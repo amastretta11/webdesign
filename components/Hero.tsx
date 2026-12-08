@@ -68,11 +68,7 @@ export default function Hero() {
             data-bio
             className="mt-4 text-[18px] leading-[1.5] text-[#444] tracking-tight4"
           >
-            <span className="block sm:inline">
-              Previously at Centerview and McKinsey
-            </span>
-            <span className="hidden sm:inline text-muted mx-1">·</span>
-            <span className="block sm:inline">Matcha enthusiast</span>
+            Previously at Centerview &amp; McKinsey
           </p>
         </div>
       </div>
