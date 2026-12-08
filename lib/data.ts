@@ -69,7 +69,7 @@ export const EXPERIENCE: Experience[] = [
     bullets: [
       "Working on understanding and securing increasingly capable AI systems.",
       {
-        label: "Contributed to MalwareBench",
+        label: "Read my writing on MalwareBench",
         href: "https://generalanalysis.com/malwarebench",
       },
     ],
@@ -165,6 +165,90 @@ export type RecentlyItem = {
 };
 
 export const RECENTLY: RecentlyItem[] = [
+  {
+    title: "Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
+    source: "Google DeepMind · Research",
+    link: "https://arxiv.org/abs/2611.11861",
+    note: "A test of how prompt-injection defenses hold up when the evaluation adapts to the model’s responses.",
+  },
+  {
+    title: "GPT-6.2 Astra and Sol System Card",
+    source: "OpenAI · System card",
+    link: "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+    note: "I looked at how OpenAI weighed benchmark results and independent evaluations when assessing cyber risk.",
+  },
+  {
+    title: "Claude Fable 5.2 and Mythos 5.2 System Card",
+    source: "Anthropic · System card",
+    link: "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    note: "I focused on what the safety evaluations tell us about Anthropic’s choices on access and safeguards.",
+  },
+  {
+    title: "Muse Spark Safety & Preparedness Report",
+    source: "Meta · Safety report",
+    link: "https://ai.meta.com/static-resource/muse-spark-safety-and-preparedness-report/",
+    note: "The search evaluations separate simple lookups from more complex tasks, which helps put the prompt-injection results in context.",
+  },
+  {
+    title: "HoneyBench",
+    source: "Goodhart Labs · Benchmark",
+    link: "https://goodhartlabs.com/honeybench",
+    note: "Tests whether models optimize for the score at the expense of the task.",
+  },
+  {
+    title: "Data to deployment",
+    source: "Yoni Rechtman · Essay",
+    link: "https://99d.substack.com/p/the-economy-is-the-corpus",
+    note: "The bet is that deploying AI in real workflows can create a proprietary data advantage.",
+  },
+  {
+    title: "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
+    source: "Gray Swan AI · Research",
+    link: "https://arxiv.org/abs/2603.15714",
+    note: "A shared set of human-found attacks makes comparisons easier. The evaluation setup still matters when comparing results across labs.",
+  },
+  {
+    title: "GPT-Red: Automated Red Teaming via Self-Play at Scale",
+    source: "OpenAI · Research",
+    link: "https://arxiv.org/abs/2607.26115",
+    note: "Explores whether self-play can surface safety failures that a fixed set of tests misses.",
+  },
+  {
+    title: "Path to Astra: critical capabilities and frontier safeguards",
+    source: "OpenAI · Research",
+    link: "https://openai.com/index/path-to-astra/",
+    note: "Traces how OpenAI’s assessment of frontier capabilities informed its deployment decisions.",
+  },
+  {
+    title: "ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents",
+    source: "Seunghyun Lee et al. · Research",
+    link: "https://arxiv.org/abs/2605.14153",
+    note: "Measuring progress in stages gives a more detailed picture of what a model can do on a cybersecurity evaluation.",
+  },
+  {
+    title: "RepliBench: Evaluating the Autonomous Replication Capabilities of Language Model Agents",
+    source: "Sid Black et al. · Research",
+    link: "https://arxiv.org/abs/2504.18565",
+    note: "Breaks the broad question of agent autonomy into capabilities that can be measured individually.",
+  },
+  {
+    title: "Distillation for Incrimination and Distillation for Capabilities",
+    source: "Redwood Research · Research",
+    link: "https://blog.redwoodresearch.org/p/paper-distillation-for-incrimination",
+    note: "What stood out to me was how much sharing a base model mattered when distillation was used to surface hidden behavior.",
+  },
+  {
+    title: "AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors",
+    source: "Anthropic · Research",
+    link: "https://alignment.anthropic.com/2026/auditbench/",
+    note: "Tests whether auditing methods can uncover deliberately hidden model behaviors.",
+  },
+  {
+    title: "AI systems could cover up misbehavior",
+    source: "METR · Research",
+    link: "https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior/",
+    note: "A passing score can be hard to interpret when the system being evaluated can influence the evidence the evaluator sees.",
+  },
   {
     title: "GLM-5.3 and the spread of advanced cyber capabilities",
     source: "Anthropic · Research",
