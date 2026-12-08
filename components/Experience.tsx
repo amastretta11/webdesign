@@ -89,7 +89,18 @@ export default function Experience() {
                     className="text-[14px] text-[#555] leading-[1.5] tracking-[-0.15px] mt-1.5"
                   >
                     <span className="text-muted">→ </span>
-                    {b}
+                    {typeof b === "string" ? (
+                      b
+                    ) : (
+                      <a
+                        href={b.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-ink underline underline-offset-2 hover:text-muted"
+                      >
+                        {b.label}
+                      </a>
+                    )}
                   </p>
                 ))}
               </div>

@@ -57,7 +57,7 @@ export type Experience = {
   period: string;
   role: string;
   group?: string;
-  bullets: string[];
+  bullets: (string | { label: string; href: string })[];
 };
 
 export const EXPERIENCE: Experience[] = [
@@ -68,6 +68,10 @@ export const EXPERIENCE: Experience[] = [
     role: "Chief of Staff",
     bullets: [
       "Working on understanding and securing increasingly capable AI systems.",
+      {
+        label: "Contributed to MalwareBench",
+        href: "https://generalanalysis.com/malwarebench",
+      },
     ],
   },
   {
@@ -115,6 +119,12 @@ export type ReadingItem = {
 };
 
 export const READING: ReadingItem[] = [
+  {
+    title: "The Song of the Cell",
+    author: "Siddhartha Mukherjee",
+    tag: "science",
+    link: "https://www.simonandschuster.com/books/The-Song-of-the-Cell/Siddhartha-Mukherjee/9781982117351",
+  },
   {
     title: "Merger Arbitrage: How to Profit from Event-Driven Arbitrage",
     author: "Thomas Kirchner",
