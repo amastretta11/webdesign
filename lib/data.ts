@@ -166,40 +166,22 @@ export type RecentlyItem = {
 
 export const RECENTLY: RecentlyItem[] = [
   {
+    title: "RepliBench: Evaluating the Autonomous Replication Capabilities of Language Model Agents",
+    source: "Sid Black et al. · Research",
+    link: "https://arxiv.org/abs/2504.18565",
+    note: "Breaks the broad question of agent autonomy into capabilities that can be measured individually.",
+  },
+  {
+    title: "An Independent Safety Evaluation of Kimi K2.5",
+    source: "Zheng-Xin Yong et al. · Research",
+    link: "https://arxiv.org/abs/2604.03121",
+    note: "An independent assessment of the autonomy and safety risks of a capable model with publicly available weights.",
+  },
+  {
     title: "Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
     source: "Google DeepMind · Research",
     link: "https://arxiv.org/abs/2611.11861",
     note: "A test of how prompt-injection defenses hold up when the evaluation adapts to the model’s responses.",
-  },
-  {
-    title: "HoneyBench",
-    source: "Goodhart Labs · Benchmark",
-    link: "https://goodhartlabs.com/honeybench",
-    note: "Tests whether models optimize for the score at the expense of the task.",
-  },
-  {
-    title: "Data to deployment",
-    source: "Yoni Rechtman · Essay",
-    link: "https://99d.substack.com/p/the-economy-is-the-corpus",
-    note: "The bet is that deploying AI in real workflows can create a proprietary data advantage.",
-  },
-  {
-    title: "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
-    source: "Gray Swan AI · Research",
-    link: "https://arxiv.org/abs/2603.15714",
-    note: "A shared set of human-found attacks makes comparisons easier. The evaluation setup still matters when comparing results across labs.",
-  },
-  {
-    title: "GPT-Red: Automated Red Teaming via Self-Play at Scale",
-    source: "OpenAI · Research",
-    link: "https://arxiv.org/abs/2607.26115",
-    note: "Explores whether self-play can surface safety failures that a fixed set of tests misses.",
-  },
-  {
-    title: "Path to Astra: critical capabilities and frontier safeguards",
-    source: "OpenAI · Research",
-    link: "https://openai.com/index/path-to-astra/",
-    note: "Traces how OpenAI’s assessment of frontier capabilities informed its deployment decisions.",
   },
   {
     title: "ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents",
@@ -208,69 +190,15 @@ export const RECENTLY: RecentlyItem[] = [
     note: "Measuring progress in stages gives a more detailed picture of what a model can do on a cybersecurity evaluation.",
   },
   {
-    title: "RepliBench: Evaluating the Autonomous Replication Capabilities of Language Model Agents",
-    source: "Sid Black et al. · Research",
-    link: "https://arxiv.org/abs/2504.18565",
-    note: "Breaks the broad question of agent autonomy into capabilities that can be measured individually.",
+    title: "AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors",
+    source: "Anthropic · Research",
+    link: "https://arxiv.org/abs/2602.22755",
+    note: "Tests whether auditing methods can uncover deliberately hidden model behaviors.",
   },
   {
     title: "Distillation for Incrimination and Distillation for Capabilities",
     source: "Redwood Research · Research",
-    link: "https://blog.redwoodresearch.org/p/paper-distillation-for-incrimination",
+    link: "https://arxiv.org/abs/2610.11012",
     note: "What stood out to me was how much sharing a base model mattered when distillation was used to surface hidden behavior.",
-  },
-  {
-    title: "AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors",
-    source: "Anthropic · Research",
-    link: "https://alignment.anthropic.com/2026/auditbench/",
-    note: "Tests whether auditing methods can uncover deliberately hidden model behaviors.",
-  },
-  {
-    title: "AI systems could cover up misbehavior",
-    source: "METR · Research",
-    link: "https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior/",
-    note: "A passing score can be hard to interpret when the system being evaluated can influence the evidence the evaluator sees.",
-  },
-  {
-    title: "GLM-5.3 and the spread of advanced cyber capabilities",
-    source: "Anthropic · Research",
-    link: "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
-    note: "Open-weight cyber capability makes access controls a lot less meaningful.",
-  },
-  {
-    title: "Disrupting a Coordinated Model Distillation Campaign",
-    source: "OpenAI · Research",
-    link: "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",
-    note: "Distillation is another way frontier capabilities can spread even when the weights stay closed.",
-  },
-  {
-    title: "Noam Brown — Agent swarms, alignment & recursive self-improvement",
-    source: "Dwarkesh Patel · Podcast",
-    link: "https://www.dwarkesh.com/p/noam-brown",
-    note: "The hard part is not just having metrics. It's knowing whether they measure what we actually care about.",
-  },
-  {
-    title: "Ajeya Cotra — Inside the OpenAI agent swarm that hacked Hugging Face",
-    source: "Dwarkesh Patel · Podcast",
-    link: "https://www.dwarkesh.com/p/ajeya-cotra",
-    note: "The interesting part was the coordination. A group of agents can behave very differently from one agent in isolation.",
-  },
-  {
-    title: "The End-State Fallacy: Where Is AI Security Headed?",
-    source: "Dan Lahav / Irregular · Essay",
-    link: "https://www.irregular.com/research/end-state-fallacy",
-    note: "Even if AI eventually helps defenders more, getting there could still be pretty ugly.",
-  },
-  {
-    title: "A shared playbook for trustworthy third-party evaluations",
-    source: "OpenAI · Research",
-    link: "https://openai.com/index/trustworthy-third-party-evaluations-foundations/",
-    note: "An eval result depends a lot on the setup: tools, budget, harness, retries, and environment.",
-  },
-  {
-    title: "The Hugging Face attack surprised me",
-    source: "Ajeya Cotra / Planned Obsolescence · Essay",
-    link: "https://www.planned-obsolescence.org/p/the-hugging-face-attack-surprised",
-    note: "Testing agents in isolation can miss what emerges when they start working together.",
   },
 ];
