@@ -172,24 +172,6 @@ export const RECENTLY: RecentlyItem[] = [
     note: "A test of how prompt-injection defenses hold up when the evaluation adapts to the model’s responses.",
   },
   {
-    title: "GPT-6.2 Astra and Sol System Card",
-    source: "OpenAI · System card",
-    link: "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
-    note: "I looked at how OpenAI weighed benchmark results and independent evaluations when assessing cyber risk.",
-  },
-  {
-    title: "Claude Fable 5.2 and Mythos 5.2 System Card",
-    source: "Anthropic · System card",
-    link: "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-    note: "I focused on what the safety evaluations tell us about Anthropic’s choices on access and safeguards.",
-  },
-  {
-    title: "Muse Spark Safety & Preparedness Report",
-    source: "Meta · Safety report",
-    link: "https://ai.meta.com/static-resource/muse-spark-safety-and-preparedness-report/",
-    note: "The search evaluations separate simple lookups from more complex tasks, which helps put the prompt-injection results in context.",
-  },
-  {
     title: "HoneyBench",
     source: "Goodhart Labs · Benchmark",
     link: "https://goodhartlabs.com/honeybench",
